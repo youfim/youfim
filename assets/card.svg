@@ -1,0 +1,49 @@
+<svg width="680" height="214" viewBox="0 0 680 214" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="680" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#11161F"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="520" y1="0" x2="680" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hairline" x1="0" y1="0" x2="680" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30363D"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#30363D"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.85" fill="#21262D"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="678.5" height="212.5" rx="14" fill="url(#bg)" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="678" height="212" rx="14" fill="url(#dots)" opacity="0.55"/>
+  <rect x="1" y="1" width="678" height="212" rx="14" fill="url(#glow)"/>
+  <line x1="28" y1="150" x2="652" y2="150" stroke="url(#hairline)" stroke-width="1"/>
+
+  <!-- Top row -->
+  <text x="32" y="38" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.8">PROFILE · SYSTEMS ENGINEERING</text>
+  <rect x="536" y="21" width="112" height="24" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle cx="551" cy="33" r="3.5" fill="#3FB950"/>
+  <text x="562" y="37" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">C++20 · Win x64</text>
+
+  <!-- Handle -->
+  <text x="32" y="84" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.6">youfim</text>
+  <text x="148" y="84" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="400">github.com/youfim</text>
+
+  <!-- Subtitle -->
+  <text x="32" y="114" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Windows internals, runtime integrity, zero-copy networking and IPC.</text>
+  <text x="32" y="133" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">No allocations on the hot path. Native C++20 ↔ Python via nanobind.</text>
+
+  <!-- Bottom metadata row -->
+  <text x="32" y="176" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.2">FOCUS</text>
+  <text x="32" y="194" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">PE Internals · DPI · Lock-Free IPC</text>
+
+  <text x="292" y="176" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.2">STACK</text>
+  <text x="292" y="194" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">C++20 · Win32 · Python · CMake</text>
+
+  <text x="536" y="176" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.2">RELEASES</text>
+  <text x="536" y="194" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">2 × v1.0.0 · CI 3/3</text>
+</svg>
