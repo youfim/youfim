@@ -2,10 +2,10 @@
 
 <img src="assets/card.svg" width="680" alt="youfim — Systems Engineer. Windows internals, runtime integrity, zero-copy networking and IPC.">
 
-<br>
+<br><br>
 
-<a href="https://github.com/youfim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Repositories.svg?variant=secondary&font=geist&logo=lu:FolderGit2&mode=dark"><img alt="Repositories" src="https://shieldcn.dev/badge/Repositories.svg?variant=secondary&font=geist&logo=lu:FolderGit2&mode=light"></picture></a>
-<a href="mailto:youfim1337@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email.svg?variant=secondary&font=geist&logo=lu:Mail&mode=dark"><img alt="Email" src="https://shieldcn.dev/badge/Email.svg?variant=secondary&font=geist&logo=lu:Mail&mode=light"></picture></a>
+<a href="https://github.com/youfim?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Repositories.svg?variant=secondary&font=geist&logo=lu:FolderGit2&mode=dark"><img alt="Repositories" src="https://shieldcn.dev/badge/Repositories.svg?variant=secondary&font=geist&logo=lu:FolderGit2&mode=light" height="24"></picture></a>
+<a href="mailto:youfim1337@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/Email.svg?variant=secondary&font=geist&logo=lu:Mail&mode=dark"><img alt="Email" src="https://shieldcn.dev/badge/Email.svg?variant=secondary&font=geist&logo=lu:Mail&mode=light" height="24"></picture></a>
 
 </div>
 
@@ -16,18 +16,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><b><a href="https://github.com/youfim/hook-detector">hook-detector</a></b> <a href="https://github.com/youfim/hook-detector/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="v1.0.0" src="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a> <a href="https://github.com/youfim/hook-detector/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/youfim/hook-detector.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="hook-detector stars" src="https://shieldcn.dev/github/stars/youfim/hook-detector.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a><br>Autonomous runtime hook detection and PE integrity engine for Windows x64 — compares live memory against on-disk images (inline, IAT, EAT, vtable, DR0–DR3) with JSON export.</p>
-      <p><sub><code>C++20</code> · <code>Win32</code> · <code>PE Internals</code> · <code>MIT</code></sub></p>
+      <p><b><a href="https://github.com/youfim/hook-detector">hook-detector</a></b> &nbsp;<a href="https://github.com/youfim/hook-detector/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="v1.0.0" src="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=light" height="18" align="absmiddle"></picture></a>&nbsp;<a href="https://github.com/youfim/hook-detector/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/stars/youfim/hook-detector.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="hook-detector stars" src="https://shieldcn.dev/github/stars/youfim/hook-detector.svg?variant=secondary&font=geist&size=xs&mode=light" height="18" align="absmiddle"></picture></a></p>
+      <p>Autonomous runtime hook detection and PE integrity engine for Windows x64 — compares live memory against on-disk images (inline, IAT, EAT, vtable, DR0–DR3) with JSON export.</p>
+      <p><sub>C++20 · Win32 · PE Internals · MIT</sub></p>
     </td>
     <td width="50%" valign="top">
-      <p><b><a href="https://github.com/youfim/kernel-bypass-dpi">kernel-bypass-dpi</a></b> <a href="https://github.com/youfim/kernel-bypass-dpi/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="v1.0.0" src="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a><br>High-throughput zero-copy DPI engine and live packet monitor with L2–L7 parsers (TLS SNI, DNS, HTTP), Windows process resolution, and Python streaming via <code>nanobind</code>.</p>
-      <p><sub><code>C++20</code> · <code>WinDivert</code> · <code>nanobind</code> · <code>MIT</code></sub></p>
+      <p><b><a href="https://github.com/youfim/kernel-bypass-dpi">kernel-bypass-dpi</a></b> &nbsp;<a href="https://github.com/youfim/kernel-bypass-dpi/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="v1.0.0" src="https://shieldcn.dev/badge/v1.0.0.svg?variant=secondary&font=geist&size=xs&mode=light" height="18" align="absmiddle"></picture></a></p>
+      <p>High-throughput zero-copy DPI engine and live packet monitor with L2–L7 parsers (TLS SNI, DNS, HTTP), Windows process resolution, and Python streaming via nanobind.</p>
+      <p><sub>C++20 · WinDivert · nanobind · MIT</sub></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <p><b><a href="https://github.com/youfim/zerocopy-ipc">zerocopy-ipc</a></b> <a href="https://github.com/youfim/zerocopy-ipc/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/CI%20passing.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="CI passing" src="https://shieldcn.dev/badge/CI%20passing.svg?variant=secondary&font=geist&size=xs&mode=light"></picture></a><br>Lock-free SPSC shared-memory IPC bridging C++20 and Python (NumPy / PyTorch) with cacheline isolation, adaptive hybrid wait (<code>WaitOnAddress</code>), and peer crash detection.</p>
-      <p><sub><code>C++20</code> · <code>Shared Memory</code> · <code>NumPy</code> · <code>PyTorch</code> · <code>nanobind</code> · <code>MIT</code></sub></p>
+      <p><b><a href="https://github.com/youfim/zerocopy-ipc">zerocopy-ipc</a></b> &nbsp;<a href="https://github.com/youfim/zerocopy-ipc/actions"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/CI%20passing.svg?variant=secondary&font=geist&size=xs&mode=dark"><img alt="CI passing" src="https://shieldcn.dev/badge/CI%20passing.svg?variant=secondary&font=geist&size=xs&mode=light" height="18" align="absmiddle"></picture></a></p>
+      <p>Lock-free SPSC shared-memory IPC bridging C++20 and Python (NumPy / PyTorch) with cacheline isolation, adaptive hybrid WaitOnAddress sync, and peer crash detection.</p>
+      <p><sub>C++20 · Shared Memory · NumPy · PyTorch · nanobind · MIT</sub></p>
     </td>
   </tr>
 </table>
